@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.core.config import settings
-from app.api import auth, venues, bookings, messages, cms
+from app.api import auth
 
 app = FastAPI(title="Venue Booking API", version="1.0.0")
 
@@ -16,10 +16,10 @@ app.add_middleware(
 
 # Include routers
 app.include_router(auth.router, prefix="/api")
-app.include_router(venues.router, prefix="/api")
-app.include_router(bookings.router, prefix="/api")
-app.include_router(messages.router, prefix="/api")
-app.include_router(cms.router, prefix="/api")
+# app.include_router(venues.router, prefix="/api")
+# app.include_router(bookings.router, prefix="/api")
+# app.include_router(messages.router, prefix="/api")
+# app.include_router(cms.router, prefix="/api")
 
 
 @app.get("/")

@@ -13,8 +13,8 @@ class UserBase(BaseModel):
 
 class UserCreate(UserBase):
     password: Optional[str] = None
-    auth_provider: AuthProvider = AuthProvider.LOCAL
-    provider_id: Optional[str] = None
+    # auth_provider: AuthProvider = AuthProvider.LOCAL
+    # provider_id: Optional[str] = None
 
 
 class UserUpdate(BaseModel):

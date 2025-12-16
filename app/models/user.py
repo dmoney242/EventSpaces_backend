@@ -34,7 +34,7 @@ class User(Base):
     updated_at = Column(DateTime(timezone=True), onupdate=func.now())
 
     # Relationships
-    bookings = relationship("Booking", back_populates="customer")
-    messages = relationship("Message", back_populates="user")
-    contacts = relationship("Contact", back_populates="user")
+    # bookings = relationship("Booking", back_populates="customer")
+    # messages = relationship("Message", back_populates="user")
+    # contacts = relationship("Contact", back_populates="user")
 
